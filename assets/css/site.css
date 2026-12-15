@@ -1,7 +1,7 @@
 /*
   Taher Ezmerli — site styles.
 
-  Colour: #000 and #fff only.
+  Colour: #000 and #fff, with #666 on hover.
   Type:   Die Grotesk when licensed files are installed (see README);
           otherwise the temporary fallback, Schibsted Grotesk (SIL OFL).
   Sizes:  name 23 · page title 20 · subheading 18 · body 15 · nav 13 · metadata 12
@@ -78,6 +78,12 @@ ul, ol { padding: 0; }
 img { display: block; max-width: 100%; height: auto; }
 
 a { color: inherit; text-decoration: none; }
+@media (hover: hover) {
+  a:hover, .menu-button:hover { color: #666; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  a, .menu-button { transition: color 150ms ease; }
+}
 :focus-visible { outline: 2px solid #000; outline-offset: 2px; }
 
 .skip { position: absolute; left: -999em; }
@@ -97,8 +103,8 @@ a { color: inherit; text-decoration: none; }
 .site-id > * { display: flex; align-items: center; white-space: nowrap; }
 /* Home mark: a house, outlined on inner pages and solid on the first page. */
 .home-mark { margin-left: -12px; padding: 0 12px; }
-.home-mark svg { width: 14px; height: 14px; fill: none; stroke: #000; stroke-width: 1; }
-.home-mark:hover svg, .home-mark[aria-current] svg { fill: #000; }
+.home-mark svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1; }
+.home-mark:hover svg, .home-mark[aria-current] svg { fill: currentColor; }
 .home-mark:focus-visible { outline-offset: -8px; }
 
 .menu { position: relative; display: flex; align-items: stretch; }
