@@ -45,7 +45,7 @@
 {{ content }}
 </main>
 <footer class="site-footer">
-  <span>© {{ site.time | date: "%Y" }} {{ site.title }}<time class="clock" hidden></time></span>
+  <span>© {{ site.time | date: "%Y" | at_least: 2027 }} {{ site.title }}<time class="clock" hidden></time></span>
   {%- unless page.url == "/" %}
   {% include links.html %}
   {%- endunless %}

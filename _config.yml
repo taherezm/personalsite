@@ -18,7 +18,7 @@ baseurl: "/personalsite"
 # programs that harvest addresses for spam are less likely to pick it up.
 # To change inbox, edit this one line. (Setting `email` to a real address
 # instead makes a clickable "Email" link, which is easier to harvest.)
-email_text: "taherezm04 at gmail dot com"
+email_text: "taherezm at outlook dot com"
 email: ""
 links:
   - label: GitHub
